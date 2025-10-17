@@ -1,0 +1,11 @@
+.wordWrapper{
+  white-space: nowrap;
+}
+
+.container{
+  @include flex(flex, row nowrap, center, center);
+}
+
+.text{
+  font-size: 40px;
+}

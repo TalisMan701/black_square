@@ -1,0 +1,118 @@
+// Colors
+// Neutral
+$black-1: rgba(36, 36, 36, 1);
+$black-2: rgba(44, 44, 44, 1);
+$black-3-70: rgba(58, 58, 58, 0.7);
+$black-4: rgba(97, 97, 97, 1);
+$black-5: rgba(220, 220, 220, 1);
+$black-6: rgba(240, 240, 240, 1);
+
+$white: rgba(251, 251, 251, 1);
+$white-80: rgba(251, 251, 251, 0.8);
+$white-60: rgba(251, 251, 251, 0.6);
+$white-40: rgba(251, 251, 251, 0.4);
+
+// Base
+$orange: #F0AD2C;
+$orange-dark: rgba(235, 70, 32, 1);
+$orange-10: rgba(255, 80, 40, 0.1);
+$orange-10-invert: rgba(81, 61, 57, 1);
+$red: rgba(246, 7, 7, 1);
+
+// Text
+$text-primary: $black-1;
+$text-link-hover: $orange;
+$text-secondary: $white-60;
+$text-inverse: $white;
+$text-grey: $black-6;
+$text-description: $black-4;
+$text-error: $red;
+$text-input-placeholder: $black-3-70;
+
+// Button
+//primary
+$button-primary-default-bg: #FFFFFF;
+$button-primary-default-border: #FFFFFF;
+$button-primary-default-color: #000000;
+
+$button-primary-hover-bg: #b5b5b5;
+$button-primary-hover-border: #b5b5b5;
+$button-primary-hover-color: #000000;
+
+$button-primary-active-bg: #b5b5b5;
+$button-primary-active-border: #b5b5b5;
+$button-primary-active-color: #000000;
+
+//secondary
+$button-secondary-default-bg: #E8DEFF;
+$button-secondary-default-border: #E8DEFF;
+$button-secondary-default-color: #8D75C5;
+
+$button-secondary-hover-bg: #d5c3ff;
+$button-secondary-hover-border: #d5c3ff;
+$button-secondary-hover-color: #8D75C5;
+
+$button-secondary-active-bg: #d5c3ff;
+$button-secondary-active-border: #d5c3ff;
+$button-secondary-active-color: #8D75C5;
+
+//ghost
+$button-ghost-default-bg: transported;
+$button-ghost-default-border: transported;
+$button-ghost-default-color: #A198B6;
+
+$button-ghost-hover-bg: transported;
+$button-ghost-hover-border: transported;
+$button-ghost-hover-color: #8D75C5;
+
+$button-ghost-active-bg: transported;
+$button-ghost-active-border: transported;
+$button-ghost-active-color: #8D75C5;
+
+//outline
+$button-outline-default-border: $orange;
+$button-outline-default-color: $orange;
+
+$button-outline-hover-bg: $orange-10;
+$button-outline-hover-border: $orange;
+$button-outline-hover-color: $orange;
+
+$button-outline-active-bg: $white;
+$button-outline-active-border: $orange;
+$button-outline-active-color: $orange;
+
+// Background
+$background-primary: $white;
+$background-secondary: $orange;
+$background-dark: $black-2;
+$background-card-dark: $black-3-70;
+$background-card: $black-6;
+
+// tab
+$tab-default-default-bg: $black-6;
+$tab-default-hover-bg: $black-6;
+
+$tab-selected-default-default-bg: $orange;
+$tab-selected-default-hover-bg: $orange;
+
+$tab-folder-default-bg: $white;
+$tab-folder-hover-bg: $white;
+
+// border
+$border-error: $red;
+$border-hover: $orange;
+$border-focus: $orange-10;
+
+// checkbox
+$checkbox-default-bg: $orange;
+$checkbox-default-border-color: $white-60;
+$checkbox-default-color: $white-60;
+$checkbox-hover-border-color: $orange;
+$checkbox-hover-color: $white-60;
+
+// radio-button
+$radio-button-default-bg: $orange;
+$radio-button-default-border-color: $white-60;
+$radio-button-default-color: $white-60;
+$radio-button-hover-border-color: $orange;
+$radio-button-hover-color: $white-60;

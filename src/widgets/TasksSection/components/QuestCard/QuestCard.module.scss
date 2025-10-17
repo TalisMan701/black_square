@@ -1,0 +1,52 @@
+.wrapper{
+  padding: 0 12px;
+  position: relative;
+  display: grid;
+  grid-template-columns: 42px 1fr;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+
+  &:not(:last-child){
+    .content{
+      border-bottom: 1px solid #7c7c7c;
+    } 
+  }
+}
+
+.img{
+  width: 42px;
+  height: 42px;
+  border-radius: 6px;
+}
+
+.content{
+  display: grid;
+  grid-template-columns: 1fr 90px;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 12px 0;
+}
+
+.info{
+
+}
+
+.title{
+  color: #FFF;
+  margin-bottom: 4px;
+}
+
+.price{
+  color: #7c7c7c;
+  font-size: 12px;
+}
+
+.btn{
+  border-radius: 5px !important;
+  & > span{
+    font-weight: bold;
+    font-size: 14px;
+  }
+}

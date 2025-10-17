@@ -1,0 +1,15 @@
+.wrapper{
+  padding-top: 20px;
+  height: calc(100% - 60px) !important;
+}
+
+.container{
+  display: flex;
+  flex-flow: column;
+  justify-content: center;
+  align-items: center;
+  & > h2{
+    text-align: center;
+    color: #FFFFFF;
+  }
+}

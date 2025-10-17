@@ -1,0 +1,50 @@
+.blockWrapper{
+  &1{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) !important;
+  }
+  &2{
+    position: absolute;
+    bottom: 25%;
+    left: 32px;
+  }
+}
+
+.block{
+  &1, &2{
+    width: 150px;
+    height: 150px;
+    border-width: 20px;
+  }
+}
+
+.textWrapper{
+  &1{
+    position: absolute;
+    top: 15%;
+    left: 12%;
+  }
+  &2{
+    position: absolute;
+    bottom: 8%;
+    left: 32px;
+  }
+}
+
+.text{
+  &1{
+    display: block;
+    font-size: 4em;
+    font-weight: bold;
+    line-height: 0.8;
+    color: #FFFFFF;
+    margin-bottom: 12px;
+  }
+
+  &2{
+    font-size: 1em;
+    color: #FFFFFF;
+  }
+}

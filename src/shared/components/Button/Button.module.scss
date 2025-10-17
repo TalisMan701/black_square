@@ -1,0 +1,181 @@
+.button{
+  $self: &;
+  @include flex(flex, row, center, center);
+  padding: var(--button-padding);
+  height: var(--button-height);
+  background: var(--button-bg);
+  color: var(--button-color);
+  cursor: pointer;
+  outline: 0;
+  border-radius: 1000px;
+  border-width: 0px;
+  text-decoration: none;
+
+  font-size: 16px;
+  font-style: normal;
+  font-weight: normal;
+  line-height: normal;
+
+  transition: background 0.2s, color 0.2s, border-color 0.2s, box-shadow 0.2s;
+  transition-timing-function: ease;
+
+  @media (hover: hover) {
+    &:hover {
+      background: var(--button-hover-bg);
+      border-color: var(--button-hover-border-color);
+      color: var(--button-hover-color);
+    }
+  }
+
+  @media (hover: none) {
+    &:active {
+      background: var(--button-hover-bg);
+      border-color: var(--button-hover-border-color);
+      color: var(--button-hover-color);
+    }
+  }
+
+  &:focus {
+    outline: 0;
+  }
+
+  /*&:active {
+    background: var(--button-active-bg);
+    border-color: var(--button-active-border-color);
+    color: var(--button-active-color);
+    box-shadow: none;
+  }*/
+
+  &:disabled {
+    background: var(--button-disabled-bg);
+    border-color: var(--button-disabled-border-color);
+    color: var(--button-disabled-color);
+    cursor: not-allowed;
+    user-select: none;
+    box-shadow: none;
+  }
+
+  &--variant {
+    &-primary {
+      --button-bg: #{$button-primary-default-bg};
+      --button-color: #{$button-primary-default-color};
+      --button-border-color: #{$button-primary-default-border};
+
+      --button-hover-bg: #{$button-primary-hover-bg};
+      --button-hover-color: #{$button-primary-hover-color};
+      --button-hover-border-color: #{$button-primary-hover-border};
+
+      --button-active-bg: #{$button-primary-active-bg};
+      --button-active-color: #{$button-primary-active-color};
+      --button-active-border-color: #{$button-primary-active-border};
+
+      --button-disabled-bg: #A4A4A4;
+      --button-disabled-color: #FFFFFF;
+      --button-disabled-border-color: #A4A4A4;
+
+      box-shadow: 0px 5px 30px 0px #26FFCC1A;
+    }
+
+    &-primary-purple {
+      --button-bg: #8A5BFD;
+      --button-color: #{$button-primary-default-color};
+      --button-border-color: #8A5BFD;
+
+      --button-hover-bg: #8A5BFD;
+      --button-hover-color: #{$button-primary-hover-color};
+      --button-hover-border-color: #8A5BFD;
+
+      --button-active-bg: #8A5BFD;
+      --button-active-color: #{$button-primary-active-color};
+      --button-active-border-color: #8A5BFD;
+
+      --button-disabled-bg: #A4A4A4;
+      --button-disabled-color: #FFFFFF;
+      --button-disabled-border-color: #A4A4A4;
+
+      box-shadow: 0px 5px 30px 0px #26FFCC1A;
+    }
+
+    &-primary-red {
+      --button-bg: #FF4040;
+      --button-color: #{$button-primary-default-color};
+      --button-border-color: #FF4040;
+
+      --button-hover-bg: #FF4040;
+      --button-hover-color: #{$button-primary-hover-color};
+      --button-hover-border-color: #FF4040;
+
+      --button-active-bg: #FF4040;
+      --button-active-color: #{$button-primary-active-color};
+      --button-active-border-color: #FF4040;
+
+      --button-disabled-bg: #A4A4A4;
+      --button-disabled-color: #FFFFFF;
+      --button-disabled-border-color: #A4A4A4;
+
+      box-shadow: 0px 5px 30px 0px #26FFCC1A;
+    }
+
+    &-secondary {
+      --button-bg: #{$button-secondary-default-bg};
+      --button-color: #{$button-secondary-default-color};
+      --button-border-color: #{$button-secondary-default-border};
+
+      --button-hover-bg: #{$button-secondary-hover-bg};
+      --button-hover-color: #{$button-secondary-hover-color};
+      --button-hover-border-color: #{$button-secondary-hover-border};
+
+      --button-active-bg: #{$button-secondary-hover-bg};
+      --button-active-color: #{$button-secondary-hover-color};
+      --button-active-border-color: #{$button-secondary-hover-border};
+
+      --button-disabled-bg: #A4A4A4;
+      --button-disabled-color: #FFFFFF;
+      --button-disabled-border-color: #A4A4A4;
+    }
+
+    &-ghost {
+      --button-bg: #{$button-ghost-default-bg};
+      --button-color: #{$button-ghost-default-color};
+      --button-border-color: #{$button-ghost-default-border};
+
+      --button-hover-bg: #{$button-ghost-hover-bg};
+      --button-hover-color: #{$button-ghost-hover-color};
+      --button-hover-border-color: #{$button-ghost-hover-border};
+
+      --button-active-bg: #{$button-ghost-active-bg};
+      --button-active-color: #{$button-ghost-active-color};
+      --button-active-border-color: #{$button-ghost-active-border};
+
+      --button-disabled-bg: #{$button-ghost-default-bg};
+      --button-disabled-color: #{$button-ghost-default-color};
+      --button-disabled-border-color: #{$button-ghost-default-border};
+
+      --button-padding: 0 0 !important;
+    }
+  }
+
+  &--size {
+    &-large {
+      --button-padding: 0 36px;
+      --button-height: 50px;
+    }
+    &-medium {
+      --button-padding: 0 32px;
+      --button-height: 40px;
+    }
+    &-small {
+      --button-padding: 0 20px;
+      --button-height: 40px;
+    }
+    &-xsmall {
+      --button-padding: 0 20px;
+      --button-height: 30px;
+    }
+  }
+}
+
+.diffTime{
+  font-weight: bold !important;
+  font-size: 13px !important;
+}

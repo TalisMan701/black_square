@@ -1,0 +1,56 @@
+.wrapper{
+  margin-bottom: 16px;
+}
+
+.content{
+  @include flex(flex, row nowrap, flex-start, flex-start);
+  gap: 8px;
+}
+
+.img{
+  width: 24px;
+  height: 24px;
+}
+
+.title{
+  color: #222;
+  font-size: 15px;
+  font-weight: 600;
+  max-width: 100%;
+}
+
+.btns{
+  margin-top: 12px;
+  @include flex(flex, row nowrap, space-between, center);
+  gap: 10px;
+}
+
+.goToTaskBtn{
+  width: 50%;
+
+  & > span{
+    font-size: 13px;
+    font-weight: 600;
+  }
+}
+
+.completedBtn{
+  @include flex(flex, row nowrap, center, center);
+  gap: 5px;
+  width: 50%;
+
+  & > span{
+    color: #6e9500;
+    font-size: 13px;
+    font-weight: 600;
+  }
+}
+
+.getTokensBtn{
+  width: 50%;
+
+  & > span{
+    font-size: 13px;
+    font-weight: 600;
+  }
+}

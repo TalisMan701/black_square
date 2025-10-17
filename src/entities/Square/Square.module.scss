@@ -1,0 +1,35 @@
+.square{
+  width: 150px;
+  height: 150px;
+  border: 20px solid #FFFFFF;
+  background-color: #000000;
+  box-shadow: 0px 10px 30px 0px #000000CC;
+  transition: transform 0.05s ease;
+  perspective: 1000px;
+
+  &:active{
+    // transform: rotate3d(0deg, 0deg, 0deg);
+  }
+}
+
+@keyframes floatUp {
+  0%{
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100%{
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+}
+
+.floatingText{
+  position: absolute;
+  z-index: 2;
+  animation: floatUp 2s forwards;
+  pointer-events: none;
+  color: #c0c0c0;
+  font-size: 20px;
+  font-weight: 600;
+  text-transform: uppercase;
+}

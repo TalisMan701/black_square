@@ -1,0 +1,54 @@
+.wrapper{
+  @include flex(flex, column, center, center);
+  height: 100%;
+  position: relative;
+}
+
+.balance{
+  color: #FFFFFF;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+  text-transform: uppercase;
+  margin-bottom: 30px;
+}
+
+.btn{
+  margin-top: 80px;
+  border-radius: 5px !important;
+
+  & span{
+    font-size: 24px;
+    font-weight: 600;
+    text-align: center;
+    text-transform: uppercase;
+  }
+}
+
+.btnLink{
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  border-radius: 5px !important;
+  height: 30px !important;
+  & span{
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center;
+    text-transform: uppercase;
+  }
+}
+
+.btnOnboard{
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  border-radius: 5px !important;
+  height: 30px !important;
+  & span{
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center;
+    text-transform: uppercase;
+  }
+}

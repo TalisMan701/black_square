@@ -1,0 +1,25 @@
+{
+  "All": {
+    "toasts": {
+      "noMoney": "Insufficient funds!",
+      "linkCopy": "Link copied to clipboard!",
+      "cannotLinkCopy": "Failed to copy link to clipboard!",
+      "errorServer": "Server error",
+      "tryLater": "Please try again later or contact support"
+    },
+    "timeIncorrect": "Unfortunately, your time is set incorrectly!",
+    "minutesShort": "m",
+    "minutesShort2": "min",
+    "secondsShort": "sec",
+    "inOneMinute": "in 1 minute",
+    "after": "After"
+  },
+  "UseMobilePage": {
+    "text": "Пожалуйста, используйте мобильное приложение!"
+  },
+  "BadServerPage": {
+    "text": "Временные затруднения на сервере. Приносим своим извинения. Скоро все заработает!",
+    "noRegistered": "Вы не были зарегистрированны, пропишите в боте ещё раз команду /start",
+    "btn": "Данные"
+  }
+}

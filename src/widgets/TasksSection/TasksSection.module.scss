@@ -1,0 +1,26 @@
+.wrapper{
+  height: 100%;
+  padding: 12px 24px 0 24px;
+  display: flex;
+  flex-flow: column;
+}
+
+.title{
+  font-size: 28px;
+  font-weight: 600;
+  color: #FFFFFF;
+  text-align: center;
+  margin: 8px 0;
+}
+
+.quests{
+  width: 100%;
+  padding: 0 0 60px 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  margin-bottom: -60px;
+  flex-grow: 1;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  background: linear-gradient(0deg, #000000f6 0%, #000000d3 85%, rgba(0, 0, 0, 0.774) 100%);
+}

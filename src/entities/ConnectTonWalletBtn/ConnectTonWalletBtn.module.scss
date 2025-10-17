@@ -1,0 +1,12 @@
+.wrapper{
+  @include flex(flex, row, flex-start, center);
+  gap: 8px;
+}
+
+.btnConnectWallet{
+  border-radius: 5px !important;
+  min-width: 150px;
+  & > span{
+    font-weight: 600;
+  }
+}

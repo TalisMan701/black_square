@@ -1,0 +1,118 @@
+.wrapper{
+  height: calc(var(--vh, 1vh) * 100);
+  @include flex(flex, column, space-between, center);
+  overflow-x: hidden;
+  overflow-y: auto;
+  padding: 24px 0 70px;
+}
+
+.guideImg{
+  width: 80%;
+  margin: 12px 0;
+}
+
+.stepText{
+  font-size: 20px;
+  font-weight: 600;
+  color: #FFFFFF;
+  width: 80%;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.topContent{
+  width: 100%;
+  @include flex(flex, column, center, center);
+  margin-top: 60px;
+}
+
+.icon{
+  width: 50px;
+  height: 50px;
+  background: #FFFFFF;
+  border-radius: 999px;
+  box-shadow: 0px 10px 30px 0px #000000CC;
+  @include flex(flex, row, center, center);
+}
+
+.title{
+  font-size: 20px;
+  font-weight: 600;
+  color: #FFFFFF;
+  text-align: center;
+  box-shadow: 0px 10px 10px 0px #000000;
+  margin-top: 15px;
+  margin-bottom: 25px;
+}
+
+.frensWrapper{
+  display: flex;
+  flex-flow: column;
+  width: 100%;
+  padding: 30px 10px 60px 10px;
+  flex-grow: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  margin-bottom: -60px;
+  background: linear-gradient(0deg, #000000 0%, #000000 65%, rgba(0, 0, 0, 0) 100%);
+}
+
+.frensCount{
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 20.4px;
+  color: #FFFFFF;
+  opacity: 0.6;
+  margin-bottom: 14px;
+}
+
+.frens{
+  display: flex;
+  flex-flow: column;
+  width: 100%;
+  flex-grow: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.frensItem{
+  width: 100%;
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 0;
+
+  &:not(:last-child){
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1)
+  }
+}
+
+.frensItemInfo{
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+
+  & > img {
+    width: 40px;
+    height: 40px;
+    border-radius: 999px;
+  }
+
+  & > span{
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 20.4px;
+    color: #FFFFFF;
+  }
+}
+
+.frensItemPrice{
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 20.4px;
+  color: #FFFFFF;
+}

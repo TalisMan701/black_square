@@ -1,0 +1,157 @@
+@mixin animationOpen($opacity: 1, $duration: 0.2s) {
+  visibility: visible;
+  opacity: $opacity;
+  transition: opacity $duration ease, visibility $duration ease, transform $duration ease;
+  transform: translateY(0);
+}
+
+@mixin animationClose() {
+  visibility: hidden;
+  opacity: 0;
+  transition: all 0.1s ease;
+  transform: translateY(-12px);
+}
+
+.wrapper {
+  $main: &;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1001;
+  display: flex;
+  width: calc(var(--vw, 1vw) * 100);
+  height: calc(var(--vh, 1vh) * 100);
+  visibility: hidden;
+  overflow: hidden;
+  justify-content: center;
+  align-items: center;
+  pointer-events: none;
+
+  &_toDown{
+    align-items: flex-end;
+  }
+
+  &_open {
+    pointer-events: all;
+    visibility: visible;
+
+    .overlay {
+      @include animationOpen(0.5);
+    }
+
+    .body {
+      margin: 0 10px;
+      width: 100%;
+      @include animationOpen();
+    }
+  }
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: #8A5BFD; // Красный цвет с прозрачностью 50%
+    transition: opacity 0.3s ease-in-out;
+    opacity: 0; // Исходное состояние - прозрачный
+    pointer-events: none; // Чтобы элемент не блокировал клики
+  }
+
+  &.filter::before {
+    opacity: 0.2; // Наложение красного фильтра
+  }
+}
+
+.overlay {
+  position: absolute;
+  top: -100px;
+  right: -100px;
+  left: -100px;
+  bottom: -100px;
+  z-index: -1;
+  cursor: pointer;
+  background: rgba(0,0,0,0.5);
+  opacity: 0;
+  backdrop-filter: blur(32px);
+}
+
+.body {
+  position: relative;
+  z-index: 1001;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  &_full-size {
+    width: 100%;
+    margin: 0 !important;
+    height: 100%;
+  }
+}
+
+.close {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 26px;
+  height: 26px;
+  background: transparent;
+  color: #1b284b;
+  border: none;
+  cursor: pointer;
+
+  &_position {
+    &_relative {
+
+    }
+
+    &_absolute {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      z-index: 1002;
+      &_inTop{
+        top: -44px;
+        right: calc(100% - 60px);
+      }
+    }
+  }
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  min-height: 20px;
+}
+
+.content {
+  width: 100%;
+  position: relative;
+  z-index: 2;
+  background-color: transparent;
+
+  &_full-size{
+    width: 100%;
+    height: 100%;
+    border-radius: 0 !important;
+  }
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: #8A5BFD; // Красный цвет с прозрачностью 50%
+    transition: opacity 0.3s ease-in-out;
+    opacity: 0; // Исходное состояние - прозрачный
+    pointer-events: none; // Чтобы элемент не блокировал клики
+  }
+
+  &.filter::before {
+    opacity: 0.2; // Наложение красного фильтра
+  }
+}

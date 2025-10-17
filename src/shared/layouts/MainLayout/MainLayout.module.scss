@@ -1,0 +1,53 @@
+.container{
+  height: calc(var(--vh, 1vh) * 100);
+  //background: radial-gradient(50% 50% at 50% 50%, rgb(255, 255, 255) 0%, rgb(242.3040148615837, 239.0625, 255) 100%);
+  background-repeat: no-repeat;
+  background-size: cover;
+  transition: background-position 0.5s ease-in-out, background-image 0.3s ease-in-out;
+  position: relative;
+
+  &::after{
+    content: "";
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.3);
+  }
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: #8A5BFD; // Красный цвет с прозрачностью 50%
+    transition: opacity 0.3s ease-in-out;
+    opacity: 0; // Исходное состояние - прозрачный
+    pointer-events: none; // Чтобы элемент не блокировал клики
+  }
+
+  &.filter::before {
+    opacity: 0.2; // Наложение красного фильтра
+  }
+}
+
+.desktop{
+  @include flex(flex, column, center, center);
+
+  & > h2{
+    text-align: center;
+  }
+}
+
+.content{
+  position: relative;
+  z-index: 2;
+  height: calc(100% - 60px) !important;
+}
+
+.matrixWrapper{
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}

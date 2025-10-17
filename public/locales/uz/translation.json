@@ -1,0 +1,25 @@
+{
+  "All": {
+    "toasts": {
+      "noMoney": "Mablagʻ yetarli emas!",
+      "linkCopy": "Xavfsizlik jadvaliga havola nusxalandi!",
+      "cannotLinkCopy": "Havolani xavfsizlik jadvaliga nusxalash muvaffaqiyatsiz tugadi!",
+      "errorServer": "Server xatosi",
+      "tryLater": "Iltimos, keyinroq qayta urin yoki qo'llab-quvvatlash bilan bog'laning"
+    },
+    "timeIncorrect": "Unfortunately, your time is set incorrectly!",
+    "minutesShort": "d",
+    "minutesShort2": "daq",
+    "secondsShort": "son",
+    "inOneMinute": "1 daqiqada",
+    "after": "After"
+  },
+  "UseMobilePage": {
+    "text": "Пожалуйста, используйте мобильное приложение!"
+  },
+  "BadServerPage": {
+    "text": "Временные затруднения на сервере. Приносим своим извинения. Скоро все заработает!",
+    "noRegistered": "Вы не были зарегистрированны, пропишите в боте ещё раз команду /start",
+    "btn": "Данные"
+  }
+}
